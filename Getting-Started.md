@@ -217,7 +217,7 @@ Your browser's **localStorage** only stores your current work-in-progress locall
 
 ## ❓ Still Stuck?
 
-- Check [FAQ & Troubleshooting](./FAQ-Troubleshooting)
+- Check [FAQ & Troubleshooting](./Troubleshooting-Advanced-Setups)
 - [Report an issue](https://github.com/acidgreenservers/CasaOS-Generator/issues)
 - Review the `README.md` in the repository
 
