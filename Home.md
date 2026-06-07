@@ -9,7 +9,7 @@ Welcome to the **CasaOS Generator** documentation hub. This wiki is the semantic
 Start with **Getting Started**, then follow the learning path that matches your needs:
 
 ### **1. Onboarding**
-### **[Getting Started](Getting-Started.md)**
+### **[Getting Started](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Getting-Started)**
 New to CasaOS Generator? Start here.
 - Installation & setup (static hosting)
 - Your first app configuration
