@@ -54,7 +54,7 @@ Sophisticated setups for complex applications.
 ---
 
 ### **5. Diagnostics**
-### **[Troubleshooting & Advanced Setups](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Advanced-Setups)**
+### **[Troubleshooting & Advanced Setups](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Troubleshooting-Advanced-Setups)**
 Diagnose problems, understand failures, and learn migration strategies.
 - Troubleshooting flowchart
 - 5 major issue categories with diagnostic checklists
