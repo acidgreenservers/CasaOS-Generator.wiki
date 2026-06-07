@@ -86,7 +86,7 @@ Manage your applications beyond generation — persist, edit, and export as a fu
 → Use [Ultimate Guide](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Ultimate-Guide) (search by field name)
 
 **I'm building something complex:**
-→ Read [CasaOS Concepts](CasaOS-Concepts.md), then explore [Advanced Patterns](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Advanced-Patterns)
+→ Read [CasaOS Concepts](https://github.com/acidgreenservers/CasaOS-Generator/wiki/CasaOS-Concepts), then explore [Advanced Patterns](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Advanced-Patterns)
 
 **Something isn't working:**
 → Check [Troubleshooting & Advanced Setups](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Troubleshooting-Advanced-Setups) for diagnostics
