@@ -18,7 +18,7 @@ New to CasaOS Generator? Start here.
 ---
 
 ### **2. Core Knowledge**
-### **[CasaOS Concepts](CasaOS-Concepts.md)**
+### **[CasaOS Concepts](https://github.com/acidgreenservers/CasaOS-Generator/wiki/CasaOS-Concepts)**
 Understand the foundational ideas that shape YAML configurations.
 - File storage model and `/DATA/` directory structure
 - Two-level metadata architecture (`x-casaos` layers)
