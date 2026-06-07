@@ -29,7 +29,7 @@ Understand the foundational ideas that shape YAML configurations.
 ---
 
 ### **3. Reference**
-### **[Ultimate Guide](Ultimate-Guide.md)**
+### **[Ultimate Guide](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Ultimate-Guide)**
 Complete field-by-field reference for every YAML field.
 - YAML structure specification
 - Root, service, and root-level x-casaos fields
