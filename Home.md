@@ -80,7 +80,7 @@ Manage your applications beyond generation — persist, edit, and export as a fu
 ## 🧭 How to Use This Wiki
 
 **I just want to generate my first app:**
-→ Start with [Getting Started](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Getting-Started), then reference [CasaOS Concepts](CasaOS-Concepts.md)
+→ Start with [Getting Started](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Getting-Started), then reference [CasaOS Concepts](https://github.com/acidgreenservers/CasaOS-Generator/wiki/CasaOS-Concepts)
 
 **I need to look up a specific field:**
 → Use [Ultimate Guide](https://github.com/acidgreenservers/CasaOS-Generator/wiki/Ultimate-Guide) (search by field name)
